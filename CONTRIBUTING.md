@@ -37,3 +37,9 @@ Acceptance criteria are optional: an issue lists them when the owner wants a che
 
 - Evidence separates what was observed from its suspected cause, and marks a cause not reproduced as a hypothesis.
 - Evidence cites commits reachable from the PR or `main`, and states its results on GitHub. A history rewrite drops commits from both, so evidence citing them is updated. *checked: conventions*
+
+## Links
+
+- **Live repository files.** Link tracked files from Markdown with relative paths so links stay valid across branches.
+- **GitHub tracker surfaces.** Use bare `#N` or `owner/repo#N` inside issues and pull requests.
+- **Tracker records and historical snapshots in Markdown.** Link issues, pull requests, comments, and attachments with full GitHub URLs, and link historical files with exact commit permalinks.
